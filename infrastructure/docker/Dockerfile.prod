@@ -5,7 +5,7 @@
 #   App targets:    ecommerce (PHP-FPM + Nginx) · assistant (Python)
 
 # ── Stage: composer-deps-bin ─────────────────────────────────────────────────
-FROM composer:2@sha256:b6dcd72ca98fa19d0e5b8476de179859704891fad06dd9e0b96833d4c430a5fc AS composer-deps-bin
+FROM composer:2@sha256:5b2137f112f939a92788ceb5e55f54859d9dbf467a44037cf7760bdda949f365 AS composer-deps-bin
 
 # ── Stage: php-deps ──────────────────────────────────────────────────────────
 FROM php:8.3@sha256:98d555ff97b3865140ad31032508c3ca089fa97a8944b14ca9dc03ea05d788cd AS php-deps
