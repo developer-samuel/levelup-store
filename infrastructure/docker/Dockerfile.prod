@@ -57,7 +57,7 @@ RUN pnpm --filter ecommerce build \
     && pnpm --filter assistant build
 
 # ── Target: ecommerce ────────────────────────────────────────────────────────
-FROM php:8.3-fpm@sha256:56e2cf0558ddfbe36e90030f763b72be2f763bcd9075890e9c68420e0dfa827e AS ecommerce
+FROM php:8.3-fpm@sha256:f4156d29d5d5926242b563ae311a493b2718154d3030335564a3078638a9793c AS ecommerce
 
 COPY --from=composer-deps-bin /usr/bin/composer /usr/local/bin/composer
 
